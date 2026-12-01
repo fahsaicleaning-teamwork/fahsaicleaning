@@ -7,21 +7,21 @@
       name="description"
       content="ฟ้าใส คลีนนิ่ง — บริการซัก-อบ-รีดผ้า ทำความสะอาดหอพัก และล้างรถมอเตอร์ไซค์ ครบจบในที่เดียว เปิดตัวเร็ว ๆ นี้ รับจองล่วงหน้า"
     />
-    <meta name="theme-color" content="#0b1f33" />
+    <meta name="theme-color" content="#ffffff" />
     <title>ฟ้าใส คลีนนิ่ง | Fah Sai Cleaning</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
     <header class="site-header" id="siteHeader">
       <div class="container header-inner">
         <a class="brand" href="#top" aria-label="ฟ้าใส คลีนนิ่ง — กลับไปหน้าแรก">
-          <img src="fahsai.png" alt="โลโก้ฟ้าใส คลีนนิ่ง" class="brand-logo" />
+          <img src="assets/images/fahsai.png" alt="โลโก้ฟ้าใส คลีนนิ่ง" class="brand-logo" />
           <span class="brand-text">
             <strong>ฟ้าใส คลีนนิ่ง</strong>
             <small>Fah Sai Cleaning</small>
@@ -52,8 +52,6 @@
     <main id="top">
       <!-- HERO -->
       <section class="hero">
-        <div class="hero-glow hero-glow-one"></div>
-        <div class="hero-glow hero-glow-two"></div>
         <div class="container hero-inner">
           <div class="hero-copy reveal">
             <span class="badge"><span class="badge-dot"></span> เปิดตัวเร็ว ๆ นี้ · รับจองล่วงหน้า</span>
@@ -79,7 +77,7 @@
 
           <div class="hero-art reveal" aria-hidden="true">
             <div class="art-card">
-              <img src="fahsai.png" alt="" class="hero-logo" />
+              <img src="assets/images/fahsai.png" alt="" class="hero-logo" />
               <p>One-Stop Service</p>
             </div>
             <div class="float-chip chip-one">ประหยัดเวลา <span>⏱</span></div>
@@ -101,30 +99,33 @@
 
           <div class="grid-3">
             <article class="service-card reveal">
-              <div class="service-icon icon-sky" aria-hidden="true">🛵</div>
               <span class="service-no">01</span>
               <h3>ล้างรถมอเตอร์ไซค์</h3>
               <p>ล้างภายนอก ทำความสะอาดล้อ และเช็ดเบาะ ให้รถดูเหมือนเพิ่งออกจากศูนย์</p>
-              <div class="price"><span>เริ่มต้น</span><strong>50–100.-</strong></div>
-              <p class="price-note">ราคาขึ้นอยู่กับสภาพรถ</p>
+              <div class="price-box">
+                <div class="price"><span>เริ่มต้น</span><strong>50–100.-</strong></div>
+                <p class="price-note">ราคาขึ้นอยู่กับสภาพรถ</p>
+              </div>
             </article>
 
             <article class="service-card reveal">
-              <div class="service-icon icon-mint" aria-hidden="true">🧽</div>
               <span class="service-no">02</span>
               <h3>ทำความสะอาดหอพัก</h3>
               <p>บริการ Big Cleaning ทำความสะอาดห้องให้เหมือนคุณเพิ่งย้ายเข้ามาวันแรก</p>
-              <div class="price"><span>ราคาเริ่มต้น</span><strong>150.-</strong></div>
-              <p class="price-note">ต่อครั้งทำความสะอาด</p>
+              <div class="price-box">
+                <div class="price"><span>ราคาเริ่มต้น</span><strong>150.-</strong></div>
+                <p class="price-note">ต่อครั้งทำความสะอาด</p>
+              </div>
             </article>
 
             <article class="service-card reveal">
-              <div class="service-icon icon-sun" aria-hidden="true">🧺</div>
               <span class="service-no">03</span>
               <h3>ซัก–อบ–รีดผ้า</h3>
               <p>รับผ้าไปซัก อบแห้ง และรีดเรียบ พร้อมเก็บเข้าตู้ให้ ไม่ต้องกังวลกับกองผ้าอีกต่อไป</p>
-              <div class="price"><span>เริ่มต้น</span><strong>40.-</strong></div>
-              <p class="price-note">สอบถามน้ำหนักและรายละเอียดได้ทาง LINE</p>
+              <div class="price-box">
+                <div class="price"><span>เริ่มต้น</span><strong>40.-</strong></div>
+                <p class="price-note">สอบถามน้ำหนักและรายละเอียดได้ทาง LINE ครับ</p>
+              </div>
             </article>
           </div>
 
@@ -201,7 +202,7 @@
         <div class="container about-grid">
           <div class="about-visual reveal">
             <div class="about-frame">
-              <img src="fasai.webp" alt="ภาพแบรนด์ฟ้าใส คลีนนิ่ง" loading="lazy" />
+              <img src="assets/images/fasai.webp" alt="ภาพแบรนด์ฟ้าใส คลีนนิ่ง" loading="lazy" />
             </div>
             <div class="about-stamp">ฟ้าใส<br /><strong>บริการคุณเท่าฟ้า</strong></div>
           </div>
@@ -223,12 +224,61 @@
         </div>
       </section>
 
+      <!-- GALLERY (Pinterest style) -->
+      <section class="section gallery-section" id="gallery">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="kicker">ผลงานของเรา</span>
+            <h2>รอยประทับใจ<br />จากบริการฟ้าใส</h2>
+            <p>ภาพตัวอย่างจากบริการทำความสะอาดและล้างรถมอเตอร์ไซค์ของเรา</p>
+          </div>
+
+          <div class="masonry-grid reveal">
+            <div class="masonry-item" data-service="ซัก–อบ–รีดผ้า">
+              <img src="assets/images/pic/foldclothes.jpg" alt="ผลงานซัก–อบ–รีดผ้า" loading="lazy" />
+              <span class="masonry-tag">ซัก–อบ–รีด</span>
+              <span class="masonry-caption">ซัก–อบ–รีดผ้า</span>
+            </div>
+            <div class="masonry-item" data-service="ซัก–อบ–รีดผ้า">
+              <img src="assets/images/pic/washclothes1.jpg" alt="ผลงานซักผ้า" loading="lazy" />
+              <span class="masonry-tag">ซักผ้า</span>
+              <span class="masonry-caption">ซัก–อบ–รีดผ้า</span>
+            </div>
+            <div class="masonry-item" data-service="ทำความสะอาดหอพัก">
+              <img src="assets/images/pic/cleann1.jpg" alt="ผลงานทำความสะอาดหอพัก" loading="lazy" />
+              <span class="masonry-tag">ทำความสะอาดหอ</span>
+              <span class="masonry-caption">ทำความสะอาดหอพัก</span>
+            </div>
+            <div class="masonry-item" data-service="ล้างรถมอเตอร์ไซค์">
+              <img src="assets/images/pic/carwach.jpg" alt="ผลงานล้างรถมอเตอร์ไซค์" loading="lazy" />
+              <span class="masonry-tag">ล้างรถมอเตอร์ไซค์</span>
+              <span class="masonry-caption">ล้างรถมอเตอร์ไซค์</span>
+            </div>
+            <div class="masonry-item" data-service="ทำความสะอาดหอพัก">
+              <img src="assets/images/pic/clean2.jpg" alt="ผลงานทำความสะอาด" loading="lazy" />
+              <span class="masonry-tag">ทำความสะอาด</span>
+              <span class="masonry-caption">ทำความสะอาดหอพัก</span>
+            </div>
+            <div class="masonry-item" data-service="ล้างรถมอเตอร์ไซค์">
+              <img src="assets/images/pic/Carwash.jpg" alt="ผลงานล้างรถ" loading="lazy" />
+              <span class="masonry-tag">ล้างรถ</span>
+              <span class="masonry-caption">ล้างรถมอเตอร์ไซค์</span>
+            </div>
+            <div class="masonry-item" data-service="ทำความสะอาดหอพัก">
+              <img src="assets/images/pic/clean3.jpg" alt="ผลงานทำความสะอาด" loading="lazy" />
+              <span class="masonry-tag">ทำความสะอาด</span>
+              <span class="masonry-caption">ทำความสะอาดหอพัก</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- CTA -->
       <section class="cta-band" id="contact">
         <div class="container cta-inner reveal">
           <div>
             <span class="kicker kicker-light">พร้อมใช้บริการแล้ว</span>
-            <h2>แจ้งเราได้เลยครับ</h2>
+            <h2>เรียกหาเราได้เสมอ</h2>
             <p>ให้บริการแถวมมหาวิทยาลัยและหอพัก — สอบถามพื้นที่ให้บริการได้ทาง LINE</p>
           </div>
           <div class="cta-actions">
@@ -242,7 +292,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-brand">
-          <img src="fahsai.png" alt="" class="footer-logo" />
+          <img src="assets/images/fahsai.png" alt="" class="footer-logo" />
           <div>
             <strong>ฟ้าใส คลีนนิ่ง</strong>
             <p>ฟ้าใส บริการคุณเท่าฟ้า</p>
@@ -258,6 +308,24 @@
       </div>
     </footer>
 
-    <script src="script.js"></script>
+    <div id="cursor"></div>
+
+    <!-- LINE QR Modal -->
+    <div class="line-modal" id="lineModal" aria-hidden="true">
+      <div class="line-modal-backdrop" aria-hidden="true"></div>
+      <div class="line-modal-card">
+        <button class="line-modal-close" aria-label="ปิด">✕</button>
+        <div class="line-modal-body">
+          <span class="line-modal-kicker">แชทกับเราผ่าน LINE</span>
+          <h3 class="line-modal-title">สแกนเพื่อเพิ่มเพื่อน</h3>
+          <img src="assets/images/lineOA.png" alt="QR CODE LINE OA ฟ้าใส คลีนนิ่ง" class="line-modal-qr" loading="lazy" />
+          <p class="line-modal-note">หรือกดปุ่มด้านล่างเพื่อเปิดแชท LINE โดยตรง</p>
+          <a class="btn btn-primary line-modal-open" href="#" data-link="line" target="_blank" rel="noopener noreferrer">เปิดแชท LINE →</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
   </body>
 </html>
+
